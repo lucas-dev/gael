@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gael cumple 3</title>
+<meta name="description" content="¡Vení a celebrar con nosotros! Domingo 24 de enero, de 12 a 18 hs, en Quincho Oasis.">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://lucas-dev.github.io/gael/">
+<meta property="og:title" content="🕷️ ¡Gael cumple 3!">
+<meta property="og:description" content="¡Vení a celebrar con nosotros! Domingo 24 de enero, de 12 a 18 hs, en Quincho Oasis.">
+<meta property="og:image" content="https://lucas-dev.github.io/gael/og.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="600">
+<meta property="og:image:height" content="800">
+<meta property="og:locale" content="es_AR">
+<meta name="claude:search" content="Interactive birthday party invitation in a comic-book superhero style. Guests tap the date, time, place and RSVP areas of the invitation picture to add the party to their calendar, open the location in maps, or confirm attendance by WhatsApp. Also known as a digital invite, e-vite or tarjeta de cumpleaños.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bangers&family=Nunito:wght@700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--red:#e3202b;--blue:#1d6fe0;--yellow:#ffd60a;--ink:#111}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:#c8141f radial-gradient(circle at 50% 30%,#e3202b,#8e0b14);color:var(--ink);font:16px/1.45 Nunito,system-ui,sans-serif;overflow-x:clip;-webkit-tap-highlight-color:transparent}
+main{min-height:100dvh;display:grid;place-items:center;padding:0;position:relative;isolation:isolate}
+main::before{content:"";position:fixed;inset:-40px;z-index:-1;background:url(invitacion.webp) center/cover;filter:blur(24px) brightness(.7)}
+.card{position:relative;width:min(100vw,calc(100dvh * 1086 / 1448));aspect-ratio:1086/1448;box-shadow:0 10px 40px rgba(0,0,0,.45)}
+.card img{display:block;width:100%;height:100%;user-select:none;-webkit-user-drag:none;pointer-events:none}
+.hot{position:absolute;border:0;padding:0;margin:0;background:transparent;cursor:pointer;border-radius:14px;outline:none}
+.hot::after{content:"";position:absolute;inset:-3px;border-radius:inherit;border:3px solid #fff;box-shadow:0 0 12px 2px rgba(255,230,0,.9);animation:pulse 1.8s ease-in-out infinite;animation-delay:var(--d,0s)}
+.tap{position:absolute;right:-3%;top:-22%;width:clamp(28px,8vw,42px);aspect-ratio:1;border-radius:50%;background:var(--yellow);border:3px solid var(--ink);box-shadow:2px 2px 0 var(--ink);display:grid;place-items:center;animation:bob 1s ease-in-out infinite;animation-delay:var(--d,0s);pointer-events:none}
+.tap svg{width:68%;height:68%}
+#rsvp .tap{right:-4%;top:-16%}
+@keyframes bob{50%{transform:translateY(-5px) rotate(-8deg)}}
+.hot:focus-visible::after{box-shadow:0 0 0 4px #fff,0 0 0 7px var(--ink);animation:none}
+.hot:active{transform:scale(.97)}
+.card.touched .hot::after{animation-duration:3.6s}
+@keyframes pulse{0%,100%{opacity:.25}50%{opacity:1}}
+#dia{left:61.5%;top:40%;width:32%;height:9.4%}
+#hora{left:61%;top:49.6%;width:36.5%;height:9.6%}
+#lugar{left:61%;top:60.2%;width:36.5%;height:13.6%}
+#rsvp{left:63%;top:75.2%;width:34%;height:12.8%;border-radius:50%}
+#spidey{left:85%;top:84.6%;width:13%;height:11%;border-radius:50%}
+.hint{position:absolute;left:50%;bottom:1.2%;transform:translateX(-50%);background:var(--yellow);color:var(--ink);border:3px solid var(--ink);box-shadow:3px 3px 0 var(--ink);font:400 clamp(16px,4.4vw,22px)/1 Bangers,Impact,sans-serif;letter-spacing:1px;padding:8px 14px;border-radius:99px;animation:bob 1s ease-in-out infinite;white-space:nowrap;pointer-events:none;transition:opacity .4s}
+.card.touched .hint{opacity:0}
+
+dialog{border:4px solid var(--ink);border-radius:22px;padding:0;width:min(92vw,420px);max-height:88dvh;overflow:auto;background:#fff;color:var(--ink);box-shadow:8px 8px 0 var(--ink)}
+dialog::backdrop{background:rgba(0,0,0,.55)}
+dialog[open]{animation:pop .22s cubic-bezier(.2,1.6,.4,1)}
+@keyframes pop{from{transform:scale(.85);opacity:0}}
+.head{padding:16px 20px 12px;border-bottom:4px solid var(--ink);display:flex;align-items:center;justify-content:space-between;gap:12px}
+.head h2{margin:0;font:400 36px/1.05 Bangers,Impact,sans-serif;letter-spacing:1px}
+.y .head{background:var(--yellow)}.b .head{background:var(--blue);color:#fff}.r .head{background:var(--red);color:#fff}
+.x{flex:none;width:44px;height:44px;border-radius:50%;border:3px solid var(--ink);background:#fff;color:var(--ink);font:900 22px/1 Nunito,sans-serif;cursor:pointer}
+.body{padding:18px 20px 22px;display:grid;gap:14px}
+.big{font:900 22px/1.2 Nunito,sans-serif;margin:0}
+.muted{margin:0;color:#444;font-weight:700}
+.count{display:flex;gap:8px;justify-content:center}
+.count div{flex:1;background:var(--ink);color:#fff;border-radius:12px;padding:8px 4px;text-align:center}
+.count b{display:block;font:400 32px/1 Bangers,Impact,sans-serif;letter-spacing:1px;color:var(--yellow)}
+.count span{font-size:12px;font-weight:800}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:10px 16px;border:3px solid var(--ink);border-radius:14px;background:var(--yellow);color:var(--ink);font:400 24px/1 Bangers,Impact,sans-serif;letter-spacing:1px;text-decoration:none;cursor:pointer;box-shadow:4px 4px 0 var(--ink)}
+.btn:active{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--ink)}
+.btn.blue{background:var(--blue);color:#fff}.btn.green{background:#25d366}.btn.white{background:#fff}
+.btn:focus-visible,.x:focus-visible,input:focus-visible,.seg label:focus-within{outline:3px solid var(--blue);outline-offset:2px}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+label.f{display:grid;gap:6px;font-weight:900}
+input[type=text],input[type=number]{font:800 16px Nunito,sans-serif;padding:12px 14px;border:3px solid var(--ink);border-radius:12px;width:100%;min-height:48px;background:#fff;color:var(--ink)}
+.seg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+.seg label{display:flex;align-items:center;justify-content:center;min-height:52px;border:3px solid var(--ink);border-radius:14px;font:400 22px/1 Bangers,Impact,sans-serif;letter-spacing:1px;cursor:pointer;background:#fff}
+.seg input{position:absolute;opacity:0;pointer-events:none}
+.seg label:has(input:checked){background:var(--yellow);box-shadow:4px 4px 0 var(--ink)}
+.seg label.no:has(input:checked){background:#ddd}
+.stepper{display:flex;align-items:center;border:3px solid var(--ink);border-radius:12px;overflow:hidden;min-height:48px}
+.stepper button{width:44px;align-self:stretch;border:0;background:var(--yellow);font:900 22px Nunito,sans-serif;cursor:pointer;color:var(--ink)}
+.stepper input{border:0!important;border-radius:0!important;text-align:center;min-height:42px!important;padding:0!important;-moz-appearance:textfield}
+.stepper input::-webkit-inner-spin-button{display:none}
+.ok{background:#fff6c2;border:3px dashed var(--ink);border-radius:12px;padding:10px 12px;font-weight:800;margin:0}
+.addr{background:#f3f3f3;border-radius:12px;padding:12px 14px;font-weight:800;margin:0}
+.small{font-size:13px;color:#555;margin:0;font-weight:700}
+#going-fields[hidden]{display:none}
+@media (prefers-reduced-motion:reduce){.hot::after,.tap,.hint,dialog[open]{animation:none}}
+</style>
+</head>
+<body>
+<main>
+  <div class="card" id="card">
+    <img src="invitacion.webp" alt="Invitación: Gael cumple 3. ¡Vení a celebrar con nosotros! Día: 24 de enero. Hora: de 12 a 18.00 hs. Lugar: Quincho Oasis, Av. Alicia Moreau de Justo MZ14 C75, Barrio Itatí 2. Traer traje de baño. Confirmar asistencia." width="1086" height="1448">
+    <button class="hot" id="dia" data-open="d-dia" aria-label="Día: 24 de enero. Agendar" style="--d:0s"></button>
+    <button class="hot" id="hora" data-open="d-hora" aria-label="Hora: de 12 a 18 horas. Agendar" style="--d:.3s"></button>
+    <button class="hot" id="lugar" data-open="d-lugar" aria-label="Lugar: Quincho Oasis. Ver mapa" style="--d:.6s"></button>
+    <button class="hot" id="rsvp" data-open="d-rsvp" aria-label="Confirmar asistencia" style="--d:.9s"></button>
+    <button class="hot" id="spidey" data-open="d-rsvp" aria-label="Confirmar asistencia" style="--d:.9s"></button>
+    <div class="hint">👆 ¡Tocá los recuadros que brillan!</div>
+  </div>
+</main>
+
+<dialog id="d-dia" class="y" aria-labelledby="t-dia">
+  <div class="head"><h2 id="t-dia">Día</h2><button class="x" data-close aria-label="Cerrar">✕</button></div>
+  <div class="body">
+    <p class="big">Domingo 24 de enero de 2027</p>
+    <div class="count" aria-live="polite"><div><b data-c="d">0</b><span>días</span></div><div><b data-c="h">0</b><span>horas</span></div><div><b data-c="m">0</b><span>min</span></div></div>
+    <a class="btn" data-cal target="_blank" rel="noopener">📅 Agendar en el calendario</a>
+  </div>
+</dialog>
+
+<dialog id="d-hora" class="b" aria-labelledby="t-hora">
+  <div class="head"><h2 id="t-hora">Hora</h2><button class="x" data-close aria-label="Cerrar">✕</button></div>
+  <div class="body">
+    <p class="big">De 12:00 a 18:00 hs</p>
+    <p class="muted">¡Traé traje de baño! 🩳💦</p>
+    <a class="btn blue" data-cal target="_blank" rel="noopener">⏰ Agendar recordatorio</a>
+  </div>
+</dialog>
+
+<dialog id="d-lugar" class="y" aria-labelledby="t-lugar">
+  <div class="head"><h2 id="t-lugar">Lugar</h2><button class="x" data-close aria-label="Cerrar">✕</button></div>
+  <div class="body">
+    <p class="big">Quincho Oasis</p>
+    <p class="addr" id="addr">Av. Alicia Moreau de Justo MZ14 C75, Barrio Itatí 2</p>
+    <a class="btn blue" id="gmaps" target="_blank" rel="noopener">📍 Abrir en Google Maps</a>
+    <a class="btn white" id="waze" target="_blank" rel="noopener">🚗 Ir con Waze</a>
+    <button class="btn white" id="copy" type="button">📋 Copiar dirección</button>
+  </div>
+</dialog>
+
+<dialog id="d-rsvp" class="r" aria-labelledby="t-rsvp">
+  <div class="head"><h2 id="t-rsvp">Confirmar asistencia</h2><button class="x" data-close aria-label="Cerrar">✕</button></div>
+  <form class="body" id="rsvp-form">
+    <label class="f">Tu nombre<input type="text" id="nombre" name="nombre" autocomplete="name" placeholder="Ej: Familia Pérez" required></label>
+    <div class="seg" role="radiogroup" aria-label="¿Venís?">
+      <label><input type="radio" name="va" id="va-si" value="si" checked>¡Voy! 🎉</label>
+      <label class="no"><input type="radio" name="va" id="va-no" value="no">No puedo 😢</label>
+    </div>
+    <div class="row" id="going-fields">
+      <label class="f">Adultos<span class="stepper"><button type="button" data-step="-1" aria-label="Menos adultos">−</button><input type="number" id="adultos" min="0" max="20" value="1" inputmode="numeric"><button type="button" data-step="1" aria-label="Más adultos">+</button></span></label>
+      <label class="f">Niños<span class="stepper"><button type="button" data-step="-1" aria-label="Menos niños">−</button><input type="number" id="ninos" min="0" max="20" value="1" inputmode="numeric"><button type="button" data-step="1" aria-label="Más niños">+</button></span></label>
+    </div>
+    <label class="f">Mensaje (opcional)<input type="text" id="msg" placeholder="¡Feliz cumple, Gael!"></label>
+    <button class="btn green" type="submit">💬 Enviar por WhatsApp</button>
+    <p class="ok" id="sent" hidden></p>
+  </form>
+</dialog>
+
+<script>
+{
+  // Número de WhatsApp de quien recibe las confirmaciones (código de país + área + número, solo dígitos).
+  // Ej. Argentina: 549 + característica sin 0 + número sin 15 → "5493794123456".
+  // Si queda vacío, WhatsApp le pide al invitado que elija el chat.
+  const HOST_PHONE = '5493704546425';
+
+  const PLACE = 'Quincho Oasis, Av. Alicia Moreau de Justo MZ14 C75, Barrio Itatí 2';
+  const START = new Date('2027-01-24T12:00:00-03:00');
+  const card = document.getElementById('card');
+  const $ = id => document.getElementById(id);
+
+  const cal = 'https://calendar.google.com/calendar/render?action=TEMPLATE'
+    + '&text=' + encodeURIComponent('🎉 Cumple de Gael (3 años)')
+    + '&dates=20270124T120000/20270124T180000&ctz=America/Argentina/Buenos_Aires'
+    + '&details=' + encodeURIComponent('¡Traer traje de baño!')
+    + '&location=' + encodeURIComponent(PLACE);
+  document.querySelectorAll('[data-cal]').forEach(a => a.href = cal);
+  $('gmaps').href = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(PLACE);
+  $('waze').href = 'https://waze.com/ul?q=' + encodeURIComponent(PLACE) + '&navigate=yes';
+
+  const tick = () => {
+    let s = Math.max(0, (START - Date.now()) / 1000);
+    const v = {d: Math.floor(s / 86400), h: Math.floor(s % 86400 / 3600), m: Math.floor(s % 3600 / 60)};
+    document.querySelectorAll('[data-c]').forEach(b => b.textContent = v[b.dataset.c]);
+  };
+  tick(); setInterval(tick, 30000);
+
+  const hand = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#111" d="M9 11.24V7.5C9 6.12 10.12 5 11.5 5S14 6.12 14 7.5v3.74c1.21-.81 2-2.18 2-3.74C16 5.01 13.99 3 11.5 3S7 5.01 7 7.5c0 1.56.79 2.93 2 3.74zm9.84 4.63l-4.54-2.26c-.17-.07-.35-.11-.54-.11H13v-6c0-.83-.67-1.5-1.5-1.5S10 6.67 10 7.5v10.74l-3.43-.72c-.08-.01-.15-.03-.24-.03-.31 0-.59.13-.79.33l-.79.8 4.94 4.94c.27.27.65.44 1.06.44h6.79c.75 0 1.33-.55 1.44-1.28l.75-5.27c.01-.07.02-.14.02-.2 0-.62-.38-1.16-.91-1.38z"/></svg>';
+  ['dia', 'hora', 'lugar', 'rsvp'].forEach(id => $(id).insertAdjacentHTML('beforeend', '<span class="tap">' + hand + '</span>'));
+
+  document.querySelectorAll('[data-open]').forEach(b => b.addEventListener('click', () => {
+    card.classList.add('touched');
+    $(b.dataset.open).showModal();
+  }));
+  document.querySelectorAll('[data-close]').forEach(b => b.addEventListener('click', () => b.closest('dialog').close()));
+  document.querySelectorAll('dialog').forEach(d => d.addEventListener('click', e => { if (e.target === d) d.close(); }));
+
+  $('copy').addEventListener('click', async e => {
+    try { await navigator.clipboard.writeText(PLACE); e.target.textContent = '✅ ¡Copiada!'; }
+    catch { e.target.textContent = 'Mantené apretada la dirección para copiarla'; }
+    setTimeout(() => e.target.textContent = '📋 Copiar dirección', 2500);
+  });
+
+  document.querySelectorAll('[data-step]').forEach(b => b.addEventListener('click', () => {
+    const i = b.parentElement.querySelector('input');
+    i.value = Math.min(20, Math.max(0, (+i.value || 0) + +b.dataset.step));
+    i.dispatchEvent(new Event('input', {bubbles: true}));
+  }));
+  const syncGoing = () => $('going-fields').hidden = !$('va-si').checked;
+  document.querySelectorAll('input[name=va]').forEach(r => r.addEventListener('change', syncGoing));
+  syncGoing();
+
+  $('rsvp-form').addEventListener('submit', e => {
+    e.preventDefault();
+    const nombre = $('nombre').value.trim();
+    const extra = $('msg').value.trim();
+    let text;
+    if ($('va-si').checked) {
+      const a = +$('adultos').value || 0, n = +$('ninos').value || 0;
+      text = `¡Hola! Soy ${nombre} y confirmo que vamos al cumple de Gael 🎉🕷️\nAdultos: ${a}\nNiños: ${n}`;
+    } else {
+      text = `¡Hola! Soy ${nombre}. Lamentablemente no vamos a poder ir al cumple de Gael 😢`;
+    }
+    if (extra) text += `\n${extra}`;
+    const url = 'https://wa.me/' + HOST_PHONE.replace(/\D/g, '') + '?text=' + encodeURIComponent(text);
+    const a = document.createElement('a');
+    a.href = url; a.target = '_blank'; a.rel = 'noopener';
+    document.body.appendChild(a); a.click(); a.remove();
+    const ok = $('sent');
+    ok.hidden = false;
+    ok.textContent = 'Se abrió WhatsApp con tu mensaje: solo falta tocar Enviar ahí. Si no se abrió, tocá el botón otra vez.';
+  });
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
